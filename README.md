@@ -24,4 +24,4 @@ Lean 4.36.0, Mathlib v4.36.0. No `sorry`, no `native_decide`; axioms `propext`, 
 
 Licensed under [Apache-2.0](LICENSE).
 
-Part of [lean-conjectures](https://github.com/josephreggy23-coder/lean-conjectures).
+Part of [lean-conjectures](https://github.com/josephreggy23-coder/leanconjectures).
