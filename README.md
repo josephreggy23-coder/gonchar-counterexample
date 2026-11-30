@@ -16,3 +16,5 @@ python exact14.py
 ```
 
 Lean 4.36.0, Mathlib v4.36.0. No `sorry`, no `native_decide`; axioms `propext`, `Classical.choice`, `Quot.sound`. Minimality of 14 is not claimed. Not peer reviewed; priority is not asserted.
+
+Licensed under [Apache-2.0](LICENSE).
