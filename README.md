@@ -1,5 +1,7 @@
 <!-- umbrella-banner -->
-<p align="center"><img src=".github/banner-jr.png" alt="A Lean 4 Counterexample to the Gonchar Polynomial Convexity Conjecture" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<p align="center"><img src=".github/banner-inter.png" alt="A Lean 4 Counterexample to the Gonchar Polynomial Convexity Conjecture" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<!-- /umbrella-banner -->
+
 <!-- /umbrella-banner -->
 
 <!-- /umbrella-banner -->
