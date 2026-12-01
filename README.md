@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Gonchar Counterexample: verify track" width="100%"></p>
+
 # Counterexample to a conjecture on Gonchar polynomials
 
 Conjecture 4 of Brauchart, Dragnev, Saff and van de Woestijne ([arXiv:1103.3086](https://arxiv.org/abs/1103.3086), Acta Math. Hungar. 137, 2012) says that the zeros of `G(d;z)` in `|z|<1, |z-1|<1` lie on a curve which is convex from the left. **It is false for d = 14**: one such zero lies strictly inside a triangle of three others.
